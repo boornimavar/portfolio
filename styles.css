@@ -9,7 +9,13 @@ html {
 }
 
 body {
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
   background: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 50%, #16213e 100%);
   color: #ffffff;
   line-height: 1.6;
@@ -42,7 +48,7 @@ nav .container {
 .logo {
   font-size: 1.5rem;
   font-weight: bold;
-  color: #00D9FF;
+  color: #00d9ff;
 }
 
 .nav-links {
@@ -59,7 +65,7 @@ nav .container {
 }
 
 .nav-links a:hover {
-  color: #00D9FF;
+  color: #00d9ff;
 }
 
 .hero {
@@ -78,7 +84,7 @@ nav .container {
   font-size: clamp(2.5rem, 5vw, 4rem);
   font-weight: 700;
   margin-bottom: 1rem;
-  background: linear-gradient(45deg, #ffffff, #00D9FF);
+  background: linear-gradient(45deg, #ffffff, #00d9ff);
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -86,7 +92,7 @@ nav .container {
 
 .hero .subtitle {
   font-size: clamp(1.2rem, 2.5vw, 1.8rem);
-  color: #00D9FF;
+  color: #00d9ff;
   margin-bottom: 1.5rem;
   font-weight: 500;
   min-height: 2.2rem;
@@ -101,9 +107,15 @@ nav .container {
   margin-bottom: 2rem;
 }
 
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
 .cta-button {
   display: inline-block;
-  background: linear-gradient(45deg, #00D9FF, #0099CC);
+  background: linear-gradient(45deg, #00d9ff, #0099cc);
   color: #ffffff;
   padding: 1rem 2rem;
   text-decoration: none;
@@ -125,6 +137,19 @@ nav .container {
   transform: translateY(0);
 }
 
+.cta-button.secondary {
+  background: transparent;
+  border: 1px solid rgba(0, 217, 255, 0.5);
+  color: #00d9ff;
+  box-shadow: none;
+}
+
+.cta-button.secondary:hover {
+  background: rgba(0, 217, 255, 0.1);
+  border-color: #00d9ff;
+  box-shadow: 0 6px 20px rgba(0, 217, 255, 0.15);
+}
+
 .particles {
   position: absolute;
   top: 0;
@@ -137,7 +162,7 @@ nav .container {
 
 .particle {
   position: absolute;
-  background: #00D9FF;
+  background: #00d9ff;
   border-radius: 50%;
   animation: float 6s ease-in-out infinite;
   pointer-events: none;
@@ -184,7 +209,8 @@ nav .container {
 }
 
 @keyframes float {
-  0%, 100% {
+  0%,
+  100% {
     transform: translateY(0) rotate(0);
     opacity: 1;
   }
@@ -204,7 +230,7 @@ section {
   font-weight: 700;
   text-align: center;
   margin-bottom: 3rem;
-  color: #00D9FF;
+  color: #00d9ff;
 }
 
 .about {
@@ -231,7 +257,7 @@ section {
   width: 300px;
   height: 300px;
   border-radius: 50%;
-  background: linear-gradient(45deg, #00D9FF, #0099CC);
+  background: linear-gradient(45deg, #00d9ff, #0099cc);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -263,7 +289,7 @@ section {
 }
 
 .skill-category h3 {
-  color: #00D9FF;
+  color: #00d9ff;
   margin-bottom: 1rem;
   font-size: 1.3rem;
 }
@@ -276,13 +302,93 @@ section {
 
 .skill-tag {
   background: rgba(0, 217, 255, 0.1);
-  color: #00D9FF;
+  color: #00d9ff;
   padding: 0.4rem 0.8rem;
   border-radius: 20px;
   font-size: 0.9rem;
   font-weight: 500;
 }
 
+/* ===== Experience ===== */
+.experience {
+  background: rgba(15, 15, 35, 0.4);
+}
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin-top: 2rem;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.experience-card {
+  background: rgba(26, 26, 46, 0.8);
+  border-radius: 15px;
+  padding: 2rem;
+  border: 1px solid rgba(0, 217, 255, 0.1);
+  border-left: 4px solid #00d9ff;
+  transition: all 0.3s ease;
+}
+
+.experience-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(0, 217, 255, 0.3);
+  border-left-color: #00d9ff;
+  box-shadow: 0 15px 40px rgba(0, 217, 255, 0.1);
+}
+
+.experience-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.experience-role {
+  color: #00d9ff;
+  font-size: 1.35rem;
+  font-weight: 600;
+}
+
+.experience-company {
+  color: #ffffff;
+  font-size: 1rem;
+  margin-top: 0.25rem;
+}
+
+.experience-date {
+  color: #b0b0b0;
+  font-size: 0.9rem;
+  white-space: nowrap;
+  padding-top: 0.35rem;
+}
+
+.experience-points {
+  list-style: none;
+  margin-bottom: 1.5rem;
+}
+
+.experience-points li {
+  color: #b0b0b0;
+  padding-left: 1.25rem;
+  position: relative;
+  margin-bottom: 0.6rem;
+  line-height: 1.6;
+}
+
+.experience-points li::before {
+  content: "▹";
+  position: absolute;
+  left: 0;
+  color: #00d9ff;
+}
+
+/* ===== Projects ===== */
 .projects {
   background: rgba(26, 26, 46, 0.5);
 }
@@ -311,17 +417,17 @@ section {
 }
 
 .project-card::before {
-  content: '';
+  content: "";
   position: absolute;
   top: 0;
   left: 0;
   right: 0;
   height: 4px;
-  background: linear-gradient(45deg, #00D9FF, #0099CC);
+  background: linear-gradient(45deg, #00d9ff, #0099cc);
 }
 
 .project-title {
-  color: #00D9FF;
+  color: #00d9ff;
   font-size: 1.5rem;
   font-weight: 600;
   margin-bottom: 1rem;
@@ -342,7 +448,7 @@ section {
 
 .tech-tag {
   background: rgba(0, 217, 255, 0.2);
-  color: #00D9FF;
+  color: #00d9ff;
   padding: 0.3rem 0.8rem;
   border-radius: 15px;
   font-size: 0.8rem;
@@ -355,7 +461,7 @@ section {
 }
 
 .project-link {
-  color: #00D9FF;
+  color: #00d9ff;
   text-decoration: none;
   font-weight: 500;
   transition: color 0.3s ease;
@@ -365,6 +471,51 @@ section {
   color: #ffffff;
 }
 
+/* ===== Certifications ===== */
+.certifications {
+  background: rgba(15, 15, 35, 0.4);
+}
+
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.cert-card {
+  background: rgba(26, 26, 46, 0.8);
+  border-radius: 15px;
+  padding: 2rem;
+  border: 1px solid rgba(0, 217, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.cert-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(0, 217, 255, 0.3);
+  box-shadow: 0 15px 40px rgba(0, 217, 255, 0.1);
+}
+
+.cert-title {
+  color: #00d9ff;
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  line-height: 1.4;
+}
+
+.cert-issuer {
+  color: #b0b0b0;
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+}
+
+.cert-card .project-link {
+  font-size: 0.9rem;
+}
+
+/* ===== Contact ===== */
 .contact-content {
   max-width: 600px;
   margin: 0 auto;
@@ -392,7 +543,7 @@ section {
 }
 
 .contact-item h3 {
-  color: #00D9FF;
+  color: #00d9ff;
   margin-bottom: 0.5rem;
 }
 
@@ -402,7 +553,7 @@ section {
 }
 
 .contact-item a:hover {
-  color: #00D9FF;
+  color: #00d9ff;
 }
 
 footer {
@@ -415,7 +566,9 @@ footer {
 .animate-on-scroll {
   opacity: 0;
   transform: translateY(30px);
-  transition: opacity 0.6s ease, transform 0.6s ease;
+  transition:
+    opacity 0.6s ease,
+    transform 0.6s ease;
 }
 
 .animate-on-scroll.visible {
@@ -433,6 +586,15 @@ footer {
   }
   .projects-grid {
     grid-template-columns: 1fr;
+  }
+  .cert-grid {
+    grid-template-columns: 1fr;
+  }
+  .experience-header {
+    flex-direction: column;
+  }
+  .experience-date {
+    padding-top: 0;
   }
   .container {
     padding: 0 1rem;
